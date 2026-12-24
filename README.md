@@ -2,35 +2,30 @@
 **Software Developer · Web Applications · Automation · AI Integrations**
 Location: Hallandale Beach, Florida, USA; open to remote
 
-## 🌐 Connect With Me
+
+
 ## 📬 Contact & Resume
 
-\<p align="left">
-&#x20; \<a href="[https://docs.google.com/document/d/1Ky8ThTgGFCaid0scpTDHHd6gd0xQwCM-HznRR_0uAmk/edit?usp=sharing](https://docs.google.com/document/d/1Ky8ThTgGFCaid0scpTDHHd6gd0xQwCM-HznRR_0uAmk/edit?usp=sharing)">
-&#x20;   \<img src="[https://img.shields.io/badge/Resume-Download%20PDF-0A66C2?style=for-the-badge&logo=googledocs&logoColor=white](https://img.shields.io/badge/Resume-Download%20PDF-0A66C2?style=for-the-badge\&logo=googledocs\&logoColor=white)" alt="Resume" />
-&#x20; \</a>
-&#x20; \<a href="[https://linktr.ee/davydkaulko](https://linktr.ee/davydkaulko)">
-&#x20;   \<img src="[https://img.shields.io/badge/All%20Links-Linktree-43E55E?style=for-the-badge&logo=linktree&logoColor=white](https://img.shields.io/badge/All%20Links-Linktree-43E55E?style=for-the-badge\&logo=linktree\&logoColor=white)" alt="All Links" />
-&#x20; \</a>
-\</p>
+[📄 Resume](https://docs.google.com/document/d/1Ky8ThTgGFCaid0scpTDHHd6gd0xQwCM-HznRR_0uAmk/edit?usp=sharing) · [🔗 All Links](https://linktr.ee/davydkaulko)
 
-**📍 Location:** Hallandale Beach, Florida, USA · Open to remote
+📍 **Hallandale Beach, Florida, USA** · Open to remote
 
-### ✉️ Email
+---
 
-- **Primary:** [davydkaulko@gmail.com](mailto\:davydkaulko@gmail.com)
-- **Backup:** [davidkaulko@gmail.com](mailto\:davidkaulko@gmail.com)
+### ✉️ Contact
 
-### 📱 Phone & Messaging
+| Channel | Details |
+|:--|:--|
+| **Email** | [davydkaulko@gmail.com](mailto:davydkaulko@gmail.com) · [Backup](mailto:davidkaulko@gmail.com) |
+| **US Phone** | [+1 (754) 703-1537](tel:+17547031537) · Primary |
+| **Ukraine Phone** | [+380 (99) 085-96-98](tel:+380990859698) · Secondary |
+| **Messaging** | [Telegram](https://t.me/Plage_Dok) · [WhatsApp](https://whatsapp.com/dl/) |
 
-- **US:** [+1 (754) 703-1537](tel:+17547031537) · Primary
-- **Ukraine:** [+380 (99) 085-96-98](tel:+380990859698) · Secondary
+### 🌐 Profiles
 
-\<p align="left">   \<a href="[https://whatsapp.com/dl/](https://whatsapp.com/dl/)" target="\_blank">     \<img src="[https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white](https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge\&logo=whatsapp\&logoColor=white)" alt="WhatsApp" />   \</a>   \<a href="[http://t.me/Plage_Dok](http://t.me/Plage_Dok)" target="\_blank">     \<img src="[https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white](https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge\&logo=telegram\&logoColor=white)" alt="Telegram" />   \</a> \</p>
+[GitHub](https://github.com/davydkaulko?tab=stars) · [Instagram](https://www.instagram.com/davydkaulko?knvt=MTBreTI1ZmE3ZndlYw==) · [Facebook](https://www.facebook.com/share/1BQ8aN4sup/)
 
-### 🌐 Social Profiles
 
-\<p align="left">   \<a href="[https://github.com/davydkaulko?tab=stars](https://github.com/davydkaulko?tab=stars)" target="\_blank">     \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" alt="GitHub" />   \</a>   \<a href="[https://www.instagram.com/davydkaulko?knvt=MTBreTI1ZmE3ZndlYw==](https://www.instagram.com/davydkaulko?knvt=MTBreTI1ZmE3ZndlYw==)" target="\_blank">     \<img src="[https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge\&logo=instagram\&logoColor=white)" alt="Instagram" />   \</a>   \<a href="[https://www.facebook.com/share/1BQ8aN4sup/](https://www.facebook.com/share/1BQ8aN4sup/)" target="\_blank">     \<img src="[https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white](https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge\&logo=facebook\&logoColor=white)" alt="Facebook" />   \</a> \</p>
 
 ## About
 
