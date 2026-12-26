@@ -37,21 +37,25 @@ I also use AI-assisted development tools as part of my daily workflow, combining
 
 ## Featured Project
 
-### Interactive 3D Configurator for Cleaning Businesses
+# Cleaning Business Website — Complete Website with Interactive 3D Configurator
 
-**A customer-facing web experience designed for cleaning companies.**
+A complete, customer-facing website concept built for cleaning businesses to showcase their services, attract potential customers, and make requesting a quote easier.
 
-[**View Live Project →**](ADD_YOUR_PROJECT_LINK_HERE)
+The website combines a modern, responsive design with an interactive 3D configurator that allows customers to explore upholstery and carpet cleaning options and build a more detailed service request.
 
-I'm developing a website concept for service businesses with an interactive 3D configurator for upholstery and carpet cleaning.
+### Key Features
 
-Key parts of the project:
-- Interactive 3D models with configurable shapes, sizes, materials, and conditions.
-- Dynamic estimates based on selected options.
-- A customer-focused interface designed to make service selection easier.
-- A quote-building experience that connects the configurator with the inquiry process.
+- **Complete Business Website:** A structured, multi-section website presenting the company, its services, benefits, and key information.
+- **Interactive 3D Configurator:** Customers can interact with 3D models and customize shapes, sizes, materials, and conditions.
+- **Dynamic Price Estimates:** Estimates adjust based on the options selected by the customer.
+- **Service Presentation:** Dedicated sections make it easier to understand available cleaning services and what the business offers.
+- **Quote Request Experience:** Connects customer selections with the inquiry process, helping turn interest into actionable service requests.
+- **Responsive Design:** An interface designed to work across desktop and mobile devices.
 
-**Built with:** React, JavaScript, custom UI components, and interactive 3D rendering.
+### Technology Stack
+React, JavaScript, custom UI components, and interactive 3D rendering.
+
+**The result:** A complete website concept that combines business presentation, interactive service customization, and quote generation in one customer-focused experience.
 
 ---
 
